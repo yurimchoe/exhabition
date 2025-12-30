@@ -1,0 +1,640 @@
+@charset "utf-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.pcheader {
+    width: calc(100% - 65px);
+    height: 76px;
+    background-color: #fff;
+    display: flex;
+    border: 5px solid #00A0E9;
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    text-align: center;
+    padding: 15px 0px 10px;
+    position: absolute;
+    position: fixed;
+    right: 0;
+    z-index: 999;
+}
+
+.pcheader ul {
+    width: 1310px;
+    height: 41.11px;
+    justify-content: center;
+    gap: 135px;
+}
+
+.logo {
+    padding: 0 40px;
+}
+
+.logo img {
+    object-fit: contain;
+}
+
+/* 찌부 ㄴㄴ */
+a {
+    text-decoration: none;
+    color: black;
+    height: 41px;
+}
+
+.pcheader >nav >ul{
+    padding: 0 0;
+}
+
+nav>ul>li,
+nav>ul>li>a {
+    color: #00A0E9;
+}
+
+nav>ul>li {
+    font-size: 30px;
+    padding-left: 23px;
+    text-align: center;
+}
+
+nav>ul,
+nav {
+    display: flex;
+}
+
+.box {
+    border: 5px solid #00A0E9;
+    background-color: white;
+    position: absolute;
+    left: 0;
+    display: none;
+}
+
+nav>ul>li:nth-child(1) .box {
+    width: 200.41px;
+    height: 245px;
+}
+
+nav>ul>li:nth-child(2) .box {
+    width: 145.2px;
+    height: 104px;
+}
+
+nav>ul>li:nth-child(3) .box {
+    width: 403.33px;
+    height: 198px;
+}
+
+nav>ul>li:nth-child(4) .box {
+    width: 228px;
+    height: 104px;
+}
+
+nav>ul>li:nth-child(5) .box {
+    width: 310.82px;
+    height: 151px;
+}
+
+nav>ul {
+    width: 100%;
+    height: 41px;
+    padding: 0 100px;
+    justify-content: space-between;
+    line-height: 230%;
+}
+
+ul li ul li {
+    padding: 3px 60px 3px 20px;
+    text-align: left;
+    line-height: 135%;
+}
+
+nav>ul>li {
+    position: relative;
+}
+
+
+
+nav>ul>li:hover>a {
+    color: black;
+    transition: all 0.2s;
+
+}
+
+nav>ul li:hover>ul {
+    display: block;
+}
+
+li>ul>li:hover {
+    background-color: #FFEF8F;
+    transition: all 0.2s;
+}
+
+li>ul>li>a:hover {
+    color: #00A0E9;
+    transition: all 0.2s;
+}
+
+.language {
+    width: 250px;
+}
+
+div .language,
+select {
+    width: 130px;
+    height: 40px;
+    padding: 0 15px;
+    font-size: 16px;
+    border-color: #e5e5e5;
+
+}
+
+/*------- header quick menu 영역------- */
+
+.quickmenu {
+    position: fixed;
+    height: 100%;
+    background-color: white;
+    top: 0;
+    left: 0;
+    border-right: 5px solid #00A0E9;
+    width: 67.047px;
+}
+
+
+.quickmenu .inner .icon::after {
+
+    content: "";
+    border-bottom: 5px solid #00A0E9;
+    display: block;
+    position: relative;
+    top: -20px;
+    left: -100px;
+    transition: all 0.1s;
+}
+
+.quickmenu .inner .icon:hover::after {
+    left: 0;
+}
+
+
+.quickmenu .inner .icon img {
+    object-fit: contain;
+    flex-direction: column;
+    display: flex;
+    position: relative;
+    margin: 0 auto;
+
+}
+
+.inner {
+    height: 94%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 50px;
+    
+}
+
+.inner a {
+    display: block;
+    position: relative;
+ 
+}
+
+/* .inner .quicktitle {
+    background-color: #00A0E9;
+    width: 20px;
+    height: 20px;
+    text-align: center;
+    padding: 2px; 
+    font-size: 18px;
+    color: white;
+    position: relative;
+    top: -60px;
+    left: 90px;
+} */
+
+.quickmenu .inner a:hover::before{
+    position: absolute;
+    left: 80px;
+    top: 28px;
+    z-index: 8;
+}
+
+.quickmenu .inner a:nth-child(1):hover::before {
+    background-color: #00A0E9;
+    content: '검색';
+    color: white;
+    position: absolute;
+    padding: 5px 5px;
+    width: 50px;
+}
+.quickmenu .inner a:nth-child(2):hover::before {
+    background-color: #00A0E9;
+    content: '디지털미술관';
+    color: white;
+    position: absolute;
+    padding: 5px 5px;
+    width: 100px;
+
+}
+.quickmenu .inner a:nth-child(3):hover::before {
+    background-color: #00A0E9;
+    content: '미술자료실';
+    color: white;
+    position: absolute;
+    padding: 5px 5px;
+    width: 90px;
+}
+.quickmenu .inner a:nth-child(4):hover::before {
+    background-color: #00A0E9;
+    content: '뮤지엄숍';
+    color: white;
+    position: absolute;
+    padding: 5px 5px;
+    width: 70px;
+}
+.quickmenu .inner a:nth-child(5):hover::before {
+    background-color: #00A0E9;
+    content: '로그인';
+    color: white;
+    position: absolute;
+    padding: 5px 5px;
+    width: 60px;
+}
+
+.quickmenu > .inner> a:hover::after {
+    content: '';
+    width: 15px;
+    height: 15px;
+    transform: rotate(45deg);
+    background-color: #00A0E9;
+    display: block;
+    position: absolute;
+    left: 75px;
+    top: 38px;
+}
+
+
+
+
+
+/* 여기서부터메인 */
+
+main {
+    padding-left: 57.047px;
+    padding-top: 76px;
+}
+
+
+.blogo {
+    display: block;
+    width: 25%;
+    padding: 30px 30px;
+    text-align: center;
+}
+
+.blogo img {
+    object-fit: contain;
+}
+
+.left,
+.center,
+.right {
+    width: 25%;
+    padding: 30px;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+li {
+    list-style: none;
+}
+
+
+.main1 {
+    display: flex;
+}
+
+/* 
+.main1 img:hover {
+
+    border-bottom: 5px solid #00A0E9;
+    box-sizing: content-box;
+
+} */
+
+.imgbox::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 5px;
+    background: #00A0E9;
+    opacity: 0;
+    transition: all .0.1s;
+}
+
+.imgbox:hover::after {
+    opacity: 1;
+}
+
+.imgbox {
+    position: relative;
+}
+
+.mainleft {
+    display: block;
+    font-size: 30px;
+    width: 100%;
+    height: 3553.52px;
+    padding: 50px 50px;
+    border: 5px solid #00A0E9;
+    border-left: none;
+    border-top: none;
+}
+
+.mainright {
+    display: block;
+    font-size: 30px;
+    width: 643.28px;
+    height: 3553.52px;
+    padding: 50px 50px;
+    border-top: 5px solid #00A0E9;
+    border-bottom: 5px solid #00A0E9;
+    border-top: none;
+}
+
+
+img {
+    display: block;
+}
+
+.title {
+    font-size: 24px;
+}
+
+.dates {
+
+    font-size: 24px;
+    color: #00A0E9;
+}
+
+main .exhibitionwrap {
+    margin-bottom: 30px;
+    margin-top: 30px;
+}
+
+.m2left {
+    display: block;
+    padding: 50px;
+    width: 643.28px;
+    height: 662.8px;
+    border-right: 5px solid #00A0E9;
+    /* border-left: 5px solid #00A0E9; */
+}
+
+.m2 {
+    display: flex;
+}
+
+.m2right {
+    padding: 50px;
+}
+
+
+.m2right li {
+    width: 1094.66px;
+    height: 62px;
+    padding: 15px 5px;
+    border-bottom: 3px solid #00A0E9;
+    font-size: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.m2right h1 {
+    margin-bottom: 20px;
+}
+
+.m2right>ul {
+    border-top: 3px solid #00A0E9;
+}
+
+.m2right ul a:hover {
+    color: #00A0E9;
+}
+
+.m2right>a {
+
+    font-size: 20px;
+    width: 970.2px;
+    height: 28px;
+
+}
+
+
+.itemwrap2 {
+    height: 371.38px;
+    width: 538px;
+    position: relative;
+    padding-top: 20px;
+}
+
+
+.itemwrap2 .swbutton-next {
+    position: absolute;
+    height: 36px;
+    width: 36px;
+    transform: translateY(-50%);
+    z-index: 10;
+    top: -25px;
+    right: 10px;
+    cursor: pointer;
+}
+
+.itemwrap2 .swbutton-prev {
+    position: absolute;
+    height: 36px;
+    width: 36px;
+    transform: translateY(-50%);
+    z-index: 10;
+    top: -25px;
+    left: 420px;
+    cursor: pointer;
+}
+
+
+.m3 {
+    width: 100%;
+    height: 671px;
+    padding: 50px;
+    border: 5px solid #00A0E9;
+    border-right: none;
+    border-left: none;
+}
+
+/* 소장품 구역 */
+.itemwrap {
+    position: relative;
+    padding-top: 50px;
+    height: 510px;
+    width: 100%;
+    /* width: 1737.95px */
+}
+
+.itemwrap .sw-next {
+    position: absolute;
+    width: 36px;
+    height: 36px;
+    top: 25px;
+    right: 1px;
+    transform: translateY(-50%);
+    z-index: 9;
+    cursor: pointer;
+    /* z축으로 꺼내는 숫자가 클수록 더 앞으로 나옴 */
+}
+
+.itemwrap .sw-prev {
+    position: absolute;
+    width: 36px;
+    height: 36px;
+    top: 25px;
+    right: 70px;
+    transform: translateY(-50%);
+    z-index: 9;
+    cursor: pointer;
+}
+
+/* 관련기관섹션 */
+
+.m4 img {
+    margin: 5px 0;
+}
+
+.m4 ul {
+    width: 100%;
+    height: 72.67px;
+    border-bottom: 5px solid #00A0E9;
+    display: flex;
+
+
+}
+
+.m4 ul li {
+    height: 100%;
+    width: 100%;
+    padding: 20px 20px;
+    font-size: 20px;
+
+}
+
+.m4 a {
+    display: flex;
+    justify-content: space-between;
+    
+   
+}
+
+.m4 ul li:hover {
+    background-color: #FFEF8F;
+    transition: 0.2s;
+}
+
+.m4 ul li a:hover {
+    color: #00A0E9;
+    transition: 0.2s;
+}
+
+.blueplus {
+    opacity: 0;
+}
+
+.m4 ul li:hover .plus {
+    opacity: 0;
+}
+
+.m4 ul li:hover .blueplus {
+    opacity: 100;
+    position: relative;
+    top: -23px;
+    transition: 0.2s;
+}
+
+
+/* 여기서부터 푸터 */
+.wrap {
+    width: 100%;
+    height: 327.13px;
+    display: flex;
+    align-items: center;
+    padding-left: 67.047px;
+}
+
+
+.banner1,
+.banner2,
+.banner3 {
+    padding: 20px 10px;
+}
+
+.banner23 {
+    display: flex;
+    margin-left: 80px;
+    gap: 5px;
+}
+
+footer {
+    position: relative;
+}
+
+.arrowtop {
+    width: 55.63px;
+    height: 55.63px;
+    background-color: #00A0E9;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 60px;
+    right: 30px;
+    position: fixed;
+    z-index: 15;
+    cursor: pointer;
+}
+
+.arrowtop img {
+    margin: 30% auto;
+
+}
+
+.fbannerinner{
+width: 8000px;
+height: 83px;
+display: flex;
+background-color: #00A0E9;
+color: white;
+font-size: 60px;
+overflow: hidden;
+animation: banner 30s linear infinite;
+}
+.fbanner{
+    width: 100%;
+    overflow: hidden;
+}
+
+@keyframes banner {
+    0%{
+        transform: translateX(0);
+
+    }
+    100%{
+        transform: translateX(-700px);
+    }
+}
